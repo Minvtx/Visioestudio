@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO -->
+  <title>Visio — Estudio Creativo · Córdoba, Argentina</title>
+  <meta name="description"
+    content="Visio es un estudio creativo con sede en Córdoba. Trabajamos en identidad, dirección de arte y construcción visual para proyectos que tienen algo que decir.">
+  <meta name="theme-color" content="#0A0A0A">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Visio — Estudio Creativo">
+  <meta property="og:description" content="Identidad, dirección de arte y construcción visual. Córdoba, Argentina.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_AR">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;700&family=DM+Sans:wght@400;500&family=Space+Mono:wght@400;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400&family=Roboto+Mono:wght@400;500;700&display=swap"
+    rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+
+<body>
+
+  <!-- ═══════════════════════════════════════════════════════
+       CURSOR
+       ═══════════════════════════════════════════════════════ -->
+  <div class="cursor" id="cursor" aria-hidden="true">
+    <div class="cursor-dot" id="cursor-dot"></div>
+    <div class="cursor-ring" id="cursor-ring">
+      <span class="cursor-text" id="cursor-text"></span>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════════════════
+       NAVBAR FIJO — siempre visible, mix-blend-mode
+       ═══════════════════════════════════════════════════════ -->
+  <header class="site-header" id="site-header">
+    <nav class="header__nav">
+      <a href="#manifesto" class="nav-link">[ MANIFIESTO ]</a>
+      <a href="#capabilities" class="nav-link">[ SERVICIOS ]</a>
+      <a href="#trabajo" class="nav-link">[ TRABAJO ]</a>
+      <a href="#contacto" class="nav-link">[ CONTACTO ]</a>
+    </nav>
+  </header>
+
+  <!-- ═══════════════════════════════════════════════════════
+       01 — HERO
+       ═══════════════════════════════════════════════════════ -->
+  <section class="hero" id="hero">
+
+    <!-- Video noir de fondo -->
+    <video class="hero-video-bg" autoplay muted loop playsinline preload="auto">
+      <source src="assets/video/hero-bg.mp4" type="video/mp4">
+    </video>
+
+    <!-- Info line — queda fija en el hero -->
+    <div class="hero__info-line" id="hero-info-line">
+      Estudio creativo · Córdoba, Argentina · 31°24'16"S 64°11'21"W
+    </div>
+
+    <!-- Z2: Isotipo SVG — MASKED (pupilas transparentes) -->
+    <div class="hero__isotipo" id="hero-isotipo">
+      <svg id="visio-isotipo" viewBox="0 0 289.82 145" xmlns="http://www.w3.org/2000/svg" role="img"
+        aria-label="Visio — isotipo">
+        <defs>
+          <mask id="eye-mask">
+            <rect width="100%" height="100%" fill="white" />
+            <path d="M144.9,106.34l-102.08-31.71v-4.03l102.08-31.84v67.58Z" fill="black" />
+            <path d="M248.09,74.22l-71.95,22.52v-48.97l71.95,22.42v4.03Z" fill="black" />
+          </mask>
+        </defs>
+        <path id="eye-outer" d="M146.22,0L0,55.17v35.03l145.22,54.8h0l144.6-55.33v-35.06L146.22,0" fill="#FFFFFF"
+          mask="url(#eye-mask)" />
+      </svg>
+    </div>
+
+    <!-- Z3: Título logotipo SVG masivo -->
+    <div class="hero__title" id="hero-title">
+      <svg viewBox="0 0 771.88 150.73" xmlns="http://www.w3.org/2000/svg" aria-label="VISIO">
+        <path d="M0,2.68h38.92l31.94,102.41,2.01,10.2,2.01-10.2L106.7,2.68h38.92l-55.16,145.22h-35.03L0,2.68Z"
+          fill="#FFFFFF" />
+        <path d="M254.13,2.68v114.89h39.33v30.33h-118.38v-30.33h41.34V33.15h-41.34V2.68h79.05Z" fill="#FFFFFF" />
+        <path
+          d="M413.17,102.14c-1.03-1.7-2.84-3.31-5.44-4.83-2.68-1.43-6.22-2.77-10.6-4.03-4.38-1.25-9.93-2.5-16.64-3.76-8.5-1.7-16.26-3.83-23.29-6.38-7.03-2.55-13.04-5.66-18.05-9.33-5.01-3.58-8.93-7.74-11.74-12.48-2.82-4.74-4.23-10.2-4.23-16.37s1.43-11.72,4.29-17.18c2.86-5.46,6.98-10.24,12.35-14.36,5.37-4.11,11.9-7.38,19.6-9.8,7.7-2.42,16.38-3.62,26.04-3.62s19.19,1.19,27.25,3.56c8.05,2.37,14.9,5.62,20.54,9.73,5.55,4.21,9.8,9.17,12.75,14.9,2.95,5.73,4.43,11.95,4.43,18.66h-37.31c0-2.42-.4-4.67-1.21-6.78-.8-2.1-2.01-4-3.62-5.7-2.24-2.24-5.26-4.03-9.06-5.37-3.8-1.34-8.39-2.01-13.76-2.01-4.56,0-8.55.45-11.95,1.34-3.4.9-6.18,2.15-8.32,3.76-1.97,1.43-3.47,3.11-4.5,5.03-1.03,1.93-1.54,3.96-1.54,6.11s.45,4.14,1.34,5.97c.89,1.83,2.5,3.47,4.83,4.9,2.23,1.52,5.32,2.89,9.26,4.09s8.95,2.26,15.03,3.15c8.77,1.43,16.91,3.27,24.43,5.5,7.52,2.24,14,5.1,19.46,8.59,5.46,3.58,9.73,7.9,12.82,12.95,3.09,5.06,4.63,11.07,4.63,18.05,0,6.44-1.54,12.37-4.63,17.78-3.09,5.42-7.45,10.09-13.09,14.03-5.73,3.94-12.62,7-20.67,9.19s-17.04,3.29-26.98,3.29c-10.92,0-20.56-1.43-28.92-4.29-8.37-2.86-15.37-6.62-21-11.27-5.64-4.56-9.91-9.77-12.82-15.64-2.91-5.86-4.36-11.74-4.36-17.65h35.57c.27,3.94,1.34,7.31,3.22,10.13,1.88,2.82,4.29,5.08,7.25,6.78,2.95,1.79,6.33,3.09,10.13,3.89,3.8.81,7.72,1.21,11.74,1.21,4.83,0,9.06-.42,12.68-1.28,3.62-.85,6.6-1.99,8.93-3.42,2.23-1.43,3.91-3.09,5.03-4.97,1.12-1.88,1.68-3.94,1.68-6.17s-.52-4.2-1.54-5.91Z"
+          fill="#FFFFFF" />
+        <path d="M597.22,2.68v30.47h-41.34s0,84.42,0,84.42h41.34v30.33h-118.38v-30.33h39.33s0-114.89,0-114.89h79.05Z"
+          fill="#FFFFFF" />
+        <path
+          d="M626.11,3.15l55.49,144.92h35.06L771.57,3.97l.31-.82h-145.77ZM701.08,105.34h-4.03l-22.52-71.95h48.97l-22.42,71.95Z"
+          fill="#FFFFFF" />
+      </svg>
+    </div>
+
+    <!-- Z6: Año — abajo derecha -->
+    <span class="hero__year" id="hero-year">© 2025</span>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════
+       02 — MANIFIESTO
+       ═══════════════════════════════════════════════════════ -->
+  <section class="manifesto" id="manifesto">
+
+    <!-- Vertical side label -->
+    <span class="manifesto__label">Manifiesto</span>
+
+    <!-- Full-width editorial content -->
+    <div class="manifesto__content">
+
+      <!-- Opening — massive text -->
+      <h2 class="manifesto__headline reveal">
+        Hay marcas que se ven como todas las demás.
+        Y hay marcas que se ven como ellas mismas.
+      </h2>
+
+      <!-- Accent — breaks the grid, enormous -->
+      <p class="manifesto__accent reveal">
+        Visio existe para las segundas.
+      </p>
+
+      <!-- Body — offset right, smaller -->
+      <div class="manifesto__body">
+        <p class="manifesto__text reveal">
+          Somos un estudio creativo de Córdoba. Trabajamos en identidad visual, dirección de arte y comunicación digital
+          para proyectos que tienen algo genuino que decir — y necesitan que eso se note.
+        </p>
+        <p class="manifesto__text reveal">
+          No llegamos con fórmulas. Llegamos con preguntas.<br>
+          Entendemos primero. Construimos después.
+        </p>
+        <p class="manifesto__text reveal">
+          Y lo que construimos dura más que la tendencia del momento.
+        </p>
+        <p class="manifesto__text manifesto__text--cta reveal">
+          Si estás armando algo que importa, estamos para hablar.
+        </p>
+      </div>
+
+    </div>
+
+    <!-- Coords -->
+    <span class="manifesto__coords reveal">
+      31°24'16"S &nbsp;64°11'21"W — OBSERVATORIO, CÓRDOBA
+    </span>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════
+       MARQUEE
+       ═══════════════════════════════════════════════════════ -->
+  <div class="marquee-wrapper" aria-hidden="true">
+    <div class="marquee-track">
+      <span>IDENTIDAD — DIRECCIÓN DE ARTE — SISTEMAS VISUALES — COMUNICACIÓN DIGITAL — CÓRDOBA, ARGENTINA — VISIO
+        —&nbsp;</span>
+      <span>IDENTIDAD — DIRECCIÓN DE ARTE — SISTEMAS VISUALES — COMUNICACIÓN DIGITAL — CÓRDOBA, ARGENTINA — VISIO
+        —&nbsp;</span>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════════════════
+       03 — SERVICIOS
+       ═══════════════════════════════════════════════════════ -->
+  <section class="capabilities" id="capabilities">
+    <div class="capabilities__header">
+      <span class="section-label">SERVICIOS</span>
+    </div>
+    <div class="capabilities__inner">
+      <div class="capability-item">
+        <span class="capability-item__title">Identidad visual</span>
+        <span class="capability-item__num">01</span>
+      </div>
+      <div class="capability-item">
+        <span class="capability-item__title">Dirección de arte</span>
+        <span class="capability-item__num">02</span>
+      </div>
+      <div class="capability-item">
+        <span class="capability-item__title">Sistemas visuales</span>
+        <span class="capability-item__num">03</span>
+      </div>
+      <div class="capability-item">
+        <span class="capability-item__title">Comunicación digital</span>
+        <span class="capability-item__num">04</span>
+      </div>
+      <div class="capability-item">
+        <span class="capability-item__title">Estrategia de contenido</span>
+        <span class="capability-item__num">05</span>
+      </div>
+      <div class="capability-item">
+        <span class="capability-item__title">Desarrollo web</span>
+        <span class="capability-item__num">06</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════
+       04 — SHOWROOM (SHIO-inspired)
+       ═══════════════════════════════════════════════════════ -->
+  <section class="showroom" id="trabajo">
+
+    <!-- Banda de texto verde -->
+    <div class="showroom-band">
+      <div class="showroom-band-track">
+        <span>TRATAMOS LA IDENTIDAD COMO ARQUITECTURA. — UN SISTEMA VISUAL CON PUNTO DE VISTA. — DISEÑO QUE DURA MÁS QUE
+          LA TENDENCIA. — VISIO ESTUDIO CÓRDOBA. — </span>
+        <span aria-hidden="true">TRATAMOS LA IDENTIDAD COMO ARQUITECTURA. — UN SISTEMA VISUAL CON PUNTO DE VISTA. —
+          DISEÑO QUE DURA MÁS QUE LA TENDENCIA. — VISIO ESTUDIO CÓRDOBA. — </span>
+      </div>
+    </div>
+
+    <!-- Fila única — Slider de proyectos -->
+    <div class="showroom-row showroom-row--top">
+      <div class="showroom-track" id="trackTop">
+
+        <a href="project.html" class="project-card" data-ratio="portrait">
+          <div class="card-media">
+            <div class="card-placeholder-bg"></div>
+          </div>
+          <div class="card-overlay">
+            <span class="card-title">Proyecto 01</span>
+            <span class="card-year">2025</span>
+          </div>
+        </a>
+
+        <a href="project.html" class="project-card" data-ratio="landscape">
+          <div class="card-media">
+            <div class="card-placeholder-bg"></div>
+          </div>
+          <div class="card-overlay">
+            <span class="card-title">Proyecto 02</span>
+            <span class="card-year">2025</span>
+          </div>
+        </a>
+
+        <article class="project-card project-card--placeholder" data-ratio="square">
+          <div class="card-placeholder-inner"><span>— En proceso</span></div>
+        </article>
+
+        <a href="project.html" class="project-card" data-ratio="portrait">
+          <div class="card-media">
+            <div class="card-placeholder-bg"></div>
+          </div>
+          <div class="card-overlay">
+            <span class="card-title">Proyecto 03</span>
+            <span class="card-year">2025</span>
+          </div>
+        </a>
+
+        <article class="project-card project-card--placeholder" data-ratio="landscape">
+          <div class="card-placeholder-inner"><span>— En proceso</span></div>
+        </article>
+
+        <a href="project.html" class="project-card" data-ratio="square">
+          <div class="card-media">
+            <div class="card-placeholder-bg"></div>
+          </div>
+          <div class="card-overlay">
+            <span class="card-title">Proyecto 04</span>
+            <span class="card-year">2025</span>
+          </div>
+        </a>
+
+        <!-- DUPLICATE FOR INFINITE LOOP -->
+        <a href="project.html" class="project-card" data-ratio="portrait" aria-hidden="true">
+          <div class="card-media">
+            <div class="card-placeholder-bg"></div>
+          </div>
+          <div class="card-overlay">
+            <span class="card-title">Proyecto 01</span>
+            <span class="card-year">2025</span>
+          </div>
+        </a>
+
+        <a href="project.html" class="project-card" data-ratio="landscape" aria-hidden="true">
+          <div class="card-media">
+            <div class="card-placeholder-bg"></div>
+          </div>
+          <div class="card-overlay">
+            <span class="card-title">Proyecto 02</span>
+            <span class="card-year">2025</span>
+          </div>
+        </a>
+
+        <article class="project-card project-card--placeholder" data-ratio="square" aria-hidden="true">
+          <div class="card-placeholder-inner"><span>— En proceso</span></div>
+        </article>
+
+        <a href="project.html" class="project-card" data-ratio="portrait" aria-hidden="true">
+          <div class="card-media">
+            <div class="card-placeholder-bg"></div>
+          </div>
+          <div class="card-overlay">
+            <span class="card-title">Proyecto 03</span>
+            <span class="card-year">2025</span>
+          </div>
+        </a>
+
+        <article class="project-card project-card--placeholder" data-ratio="landscape" aria-hidden="true">
+          <div class="card-placeholder-inner"><span>— En proceso</span></div>
+        </article>
+
+        <a href="project.html" class="project-card" data-ratio="square" aria-hidden="true">
+          <div class="card-media">
+            <div class="card-placeholder-bg"></div>
+          </div>
+          <div class="card-overlay">
+            <span class="card-title">Proyecto 04</span>
+            <span class="card-year">2025</span>
+          </div>
+        </a>
+
+      </div>
+    </div>
+
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════
+       05 — FOOTER · Canvas 2D Eye Background
+       ═══════════════════════════════════════════════════════ -->
+  <footer class="footer" id="contacto">
+
+    <!-- Canvas 2D — ojo vive acá, detrás de todo -->
+    <canvas class="footer-canvas" id="footer-eye-canvas"></canvas>
+
+    <!-- Contenido encima del canvas -->
+    <div class="footer-content">
+
+      <!-- Top: email + nav -->
+      <!-- Top: CTA -->
+      <div class="footer-top">
+        <div class="footer-cta-block">
+          <h2 class="footer-question">
+            ¿Estás construyendo algo?
+          </h2>
+
+          <a href="https://wa.me/5493513845869" target="_blank" class="footer-btn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"
+              style="margin-right: 12px;">
+              <path
+                d="M17.472 14.382C17.112 14.022 14.202 12.582 13.842 12.582C13.482 12.582 12.802 13.002 12.422 13.542C12.042 14.082 11.502 14.182 11.142 14.022C10.782 13.862 9.072 13.112 7.612 11.602C6.412 10.382 6.002 9.772 5.822 9.412C5.642 9.052 5.822 8.872 6.002 8.632C6.182 8.392 6.362 8.212 6.542 8.032C6.722 7.852 6.812 7.672 7.002 7.312C7.182 6.952 7.182 6.772 7.002 6.412C6.822 6.052 5.742 3.392 5.382 2.502C5.022 1.602 4.662 1.602 4.302 1.602H3.222C2.862 1.602 2.502 1.782 2.142 2.142C1.782 2.502 0.702 3.582 0.702 5.742C0.702 7.902 2.322 9.982 2.502 10.342C2.682 10.702 5.572 15.652 10.002 17.652C14.432 19.652 14.432 19.112 15.232 19.112C16.032 19.112 17.832 18.212 18.202 17.132C18.572 16.052 18.572 15.332 18.392 15.062C18.212 14.792 17.832 14.742 17.472 14.382Z" />
+            </svg>
+            HABLEMOS
+          </a>
+          <span class="footer-email-small">
+            o escribinos a <a href="mailto:hola@visio.ar">hola@visio.ar</a>
+          </span>
+        </div>
+      </div>
+
+      <!-- Divisor -->
+      <div class="footer-divider"></div>
+
+      <!-- Bottom: columnas -->
+      <div class="footer-bottom">
+        <div class="footer-col">
+          <span class="footer-col-label">ESTUDIO</span>
+          <p>Visio</p>
+          <p>Córdoba, Argentina</p>
+          <p>Barrio Observatorio</p>
+        </div>
+        <div class="footer-col">
+          <span class="footer-col-label">INTERNO</span>
+          <a href="#inicio">Inicio</a>
+          <a href="#trabajo">Trabajo</a>
+          <a href="#capabilities">Servicios</a>
+          <a href="#contacto">Contacto</a>
+        </div>
+        <div class="footer-col">
+          <span class="footer-col-label">EXTERNO</span>
+          <a href="https://instagram.com/visio" target="_blank" rel="noopener">Instagram</a>
+          <a href="mailto:hola@visio.ar">Email</a>
+        </div>
+        <div class="footer-col footer-col--right">
+          <span class="footer-copy">© 2025 VISIO</span>
+          <span class="footer-rights">Todos los derechos reservados</span>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="js/cursor.js"></script>
+  <script src="js/eye.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/main.js"></script>
+
+</body>
+
+</html>

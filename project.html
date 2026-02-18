@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Visio — Proyecto</title>
+  <meta name="description" content="Detalle del proyecto. Visio Estudio Creativo.">
+  <meta name="theme-color" content="#0A0A0A">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;700&family=DM+Sans:wght@400;500&family=Space+Mono:wght@400;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400&family=Roboto+Mono:wght@400;500;700&display=swap"
+    rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+
+<body class="project-body">
+
+  <div class="cursor" id="cursor" aria-hidden="true">
+    <div class="cursor-dot" id="cursor-dot"></div>
+    <div class="cursor-ring" id="cursor-ring">
+      <span class="cursor-text" id="cursor-text"></span>
+    </div>
+  </div>
+
+  <header class="project-header">
+    <a href="index.html" class="project-close-btn">[ CERRAR ]</a>
+  </header>
+
+  <main class="project-detail">
+    <div class="project-intro">
+      <h1 class="project-title">Nombre del Proyecto</h1>
+      <div class="project-meta">
+        <span>Identidad Visual</span>
+        <span>2025</span>
+      </div>
+      <div class="project-description">
+        <p>Descripción del proyecto. Enfoque estratégico y desarrollo visual para una marca que busca diferenciarse. El
+          sistema se construye a partir de...</p>
+      </div>
+    </div>
+
+    <div class="project-gallery">
+      <div class="project-media-item" style="aspect-ratio: 16/9"></div>
+      <div class="project-media-item" style="aspect-ratio: 4/5"></div>
+      <div class="project-media-item" style="aspect-ratio: 1/1"></div>
+    </div>
+  </main>
+
+  <footer class="project-footer">
+    <a href="project.html" class="next-project-link">Siguiente Proyecto →</a>
+  </footer>
+
+  <script src="js/cursor.js"></script>
+  <!-- gsap not needed for basic layout yet, or maybe for smooth scroll? -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+
+  <script>
+    // Simple Cursor Init
+    document.addEventListener('DOMContentLoaded', () => {
+      if (window.VisioCursor) {
+        window.VisioCursor.init();
+      }
+    });
+  </script>
+
+</body>
+
+</html>
